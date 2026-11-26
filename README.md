@@ -12,7 +12,7 @@ One line roasting the snooze button: the only button that loves me — it gives 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (157 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (155 characters, one line, deterministic).
 
 ---
 
